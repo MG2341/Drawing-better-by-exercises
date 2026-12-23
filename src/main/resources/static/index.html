@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1b1f2a">
+    <title>Shape Practice</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="app">
+    <header class="topbar">
+        <div>
+            <h1>Shape Practice</h1>
+            <p class="subtitle" id="level-label">Loading levels...</p>
+            <p class="instruction" id="instruction"></p>
+        </div>
+        <p class="controls">Drag to draw &middot; Enter: submit &middot; C: clear</p>
+    </header>
+
+    <section class="stage" aria-label="Drawing board">
+        <canvas id="board" width="960" height="640" aria-label="Draw your line here"></canvas>
+        <div class="loading" id="loading">Loading levels...</div>
+    </section>
+
+    <footer class="panel">
+        <p class="status" id="status" aria-live="polite">Draw your line, then press Enter.</p>
+        <div class="actions">
+            <button class="button button--ghost" id="clear-button" type="button" disabled>Clear</button>
+            <button class="button button--primary" id="primary-button" type="button" disabled>Submit</button>
+        </div>
+    </footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
